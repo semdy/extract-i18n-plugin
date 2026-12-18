@@ -78,7 +78,7 @@
     "prepack": "npm run build"
   },
   "peerDependencies": {
-    "@angular/compiler": "^22.3.2",
+    "@angular/compiler": "^22.3.3",
     "@glimmer/syntax": "*",
     "@rsbuild/core": "^1 || ^2",
     "prettier-plugin-marko": "^4.1.5",
@@ -110,13 +110,13 @@
     }
   },
   "dependencies": {
-    "@babel/core": "^8.1.5",
-    "@babel/generator": "^8.1.5",
+    "@babel/core": "^8.1.8",
+    "@babel/generator": "^8.1.8",
     "@babel/helper-plugin-utils": "^8.1.5",
-    "@babel/parser": "^8.1.5",
-    "@babel/traverse": "^8.1.5",
-    "@babel/types": "^8.1.5",
-    "@rollup/pluginutils": "^5.6.0",
+    "@babel/parser": "^8.1.8",
+    "@babel/traverse": "^8.1.8",
+    "@babel/types": "^8.1.8",
+    "@rollup/pluginutils": "^5.6.1",
     "@types/tunnel": "^0.0.7",
     "@vitalets/google-translate-api": "^9.2.1",
     "@vue/compiler-dom": "^3.5.47",
@@ -128,18 +128,18 @@
     "esbuild-register": "^3.6.0",
     "fs-extra": "^11.4.1",
     "htmljs-parser": "^5.22.2",
-    "magic-string": "^1.4.5",
+    "magic-string": "^1.5.0",
     "mri": "^1.2.0",
-    "prettier": "^3.10.2",
+    "prettier": "^3.10.3",
     "tinyglobby": "^0.2.17",
     "tunnel": "0.0.6"
   },
   "devDependencies": {
-    "@angular/compiler": "^22.3.2",
+    "@angular/compiler": "^22.3.3",
     "@glimmer/syntax": "^0.97.0",
-    "@rsbuild/core": "^2.3.8",
+    "@rsbuild/core": "^2.3.10",
     "prettier-plugin-marko": "^4.1.5",
     "prettier-plugin-svelte": "^4.2.0",
-    "svelte": "^5.60.2"
+    "svelte": "^5.61.1"
   }
 }
