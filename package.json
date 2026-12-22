@@ -124,7 +124,6 @@
     "@vue/compiler-sfc": "^3.5.48",
     "axios": "^1.22.0",
     "c12": "^4.0.0-rc.4",
-    "crypto-js": "^4.2.0",
     "esbuild": "^0.28.2",
     "esbuild-register": "^3.6.0",
     "fs-extra": "^11.4.1",
