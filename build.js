@@ -25,7 +25,9 @@ await Promise.all(
     const output = path.relative("lib", file).replace(/\.js$/, ".cjs");
     await fs.outputFile(
       path.join("cjs", output),
-      code.replace(/((?:\.{1,2}\/)[^"'`]+?)\.js(?=["'`])/g, "$1.cjs")
+      code.replace(/((?:\.{1,2}\/)[^"'`]+?)\.js(?=["'`])/g, "$1.cjs"),
+      // Match esbuild.build() executable output for files with a hashbang.
+      { mode: code.startsWith("#!") ? 0o755 : 0o644 }
     );
   })
 );
