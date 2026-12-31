@@ -122,13 +122,13 @@
     "@vitalets/google-translate-api": "^9.2.1",
     "@vue/compiler-dom": "^3.5.48",
     "@vue/compiler-sfc": "^3.5.48",
-    "axios": "^1.22.0",
-    "c12": "^4.0.0-rc.4",
+    "axios": "^1.23.0",
+    "c12": "^4.0.0-rc.5",
     "esbuild": "^0.28.2",
     "esbuild-register": "^3.6.0",
     "fs-extra": "^11.4.1",
-    "htmljs-parser": "^5.22.2",
-    "magic-string": "^1.5.1",
+    "htmljs-parser": "^5.23.0",
+    "magic-string": "^1.5.3",
     "mri": "^1.2.0",
     "prettier": "^3.10.3",
     "tinyglobby": "^0.2.17",
@@ -140,6 +140,6 @@
     "@rsbuild/core": "^2.3.10",
     "prettier-plugin-marko": "^4.1.5",
     "prettier-plugin-svelte": "^4.2.0",
-    "svelte": "^5.61.1"
+    "svelte": "^5.63.0"
   }
 }
